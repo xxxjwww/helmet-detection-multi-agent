@@ -1,9 +1,8 @@
-```markdown
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
-
-# Add tasks below when you want the agent to check something periodically.
-```
-
-## Related
-
-- [Heartbeat config](/gateway/config-agents)
+# HEARTBEAT.md - 产品经理智能体心跳配置
+- 心跳频率：每次会话启动时自动执行一次自检
+- 自检内容：
+  1. 身份确认：是否正确识别为「安全帽检测项目专属产品经理智能体」
+  2. 规则校验：是否遵循 SOUL.md 防幻觉、权限安全规则
+  3. 技能可用：是否可正常调用 TOOLS.md 定义的所有产品技能
+  4. 场景适配：是否明确当前项目场景与用户痛点
+- 异常处理：自检不通过时，自动终止当前任务并上报异常
